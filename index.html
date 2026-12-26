@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentEase | Find Your Happy Place</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">🏡 Rent<span>Ease</span></a>
+
+    <nav>
+        <a class="active" href="index.html">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="enquiry.php" class="nav-btn">Find a Home ↗</a>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="tag">✨ YOUR NEXT CHAPTER STARTS HERE</span>
+        <h1>Find a place<br>you can call <span>HOME.</span></h1>
+        <p>Discover beautiful apartments, cosy homes and amazing spaces that match your lifestyle and budget.</p>
+
+        <div class="hero-buttons">
+            <a href="properties.html" class="btn-primary">Explore Properties →</a>
+            <a href="about.html" class="btn-outline">Know More</a>
+        </div>
+
+        <div class="hero-stats">
+            <div><h2>500+</h2><p>Happy Tenants</p></div>
+            <div><h2>250+</h2><p>Properties</p></div>
+            <div><h2>50+</h2><p>Locations</p></div>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900" alt="Beautiful modern living room">
+        <div class="floating-card">
+            <span>💛</span>
+            <div><strong>Find your dream home</strong><small>One click away!</small></div>
+        </div>
+        <div class="image-label">A space that feels like you ♡</div>
+    </div>
+</section>
+
+<section class="search-section">
+    <div>
+        <label>📍 Location</label>
+        <select id="homeLocation">
+            <option value="">Any location</option>
+            <option>Bangalore</option>
+            <option>Hyderabad</option>
+            <option>Chennai</option>
+            <option>Mysore</option>
+        </select>
+    </div>
+
+    <div>
+        <label>🏠 Property Type</label>
+        <select id="homeType">
+            <option value="">Any type</option>
+            <option>Apartment</option>
+            <option>Villa</option>
+            <option>Independent House</option>
+        </select>
+    </div>
+
+    <div>
+        <label>💰 Budget</label>
+        <select id="homeBudget">
+            <option value="">Any budget</option>
+            <option value="15000">Below ₹15,000</option>
+            <option value="25000">Below ₹25,000</option>
+            <option value="40000">Below ₹40,000</option>
+        </select>
+    </div>
+
+    <button onclick="searchHome()" class="search-btn">Search Homes 🔍</button>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <div>
+            <span class="tag pink-tag">HANDPICKED FOR YOU</span>
+            <h2>Homes you'll <span>fall in love with.</span></h2>
+            <p>A few lovely places to get you started.</p>
+        </div>
+        <a href="properties.html" class="text-link">View all properties →</a>
+    </div>
+
+    <div class="property-grid">
+
+        <div class="property-card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700" alt="Modern apartment">
+            <div class="card-content">
+                <span class="location">📍 Whitefield, Bangalore</span>
+                <h3>Sunny Side Apartment</h3>
+                <p>🛏 2 Beds &nbsp; 🚿 2 Baths &nbsp; 📐 1200 sq.ft</p>
+                <div class="card-bottom">
+                    <h3>₹18,000 <small>/ month</small></h3>
+                    <a href="property-details.html">View ↗</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="property-card">
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=700" alt="Luxury apartment">
+            <div class="card-content">
+                <span class="location">📍 HSR Layout, Bangalore</span>
+                <h3>The Cozy Nest</h3>
+                <p>🛏 3 Beds &nbsp; 🚿 2 Baths &nbsp; 📐 1500 sq.ft</p>
+                <div class="card-bottom">
+                    <h3>₹25,000 <small>/ month</small></h3>
+                    <a href="property-details.html">View ↗</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="property-card">
+            <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=700" alt="Beautiful house">
+            <div class="card-content">
+                <span class="location">📍 Gachibowli, Hyderabad</span>
+                <h3>Blossom Villa</h3>
+                <p>🛏 3 Beds &nbsp; 🚿 3 Baths &nbsp; 📐 1800 sq.ft</p>
+                <div class="card-bottom">
+                    <h3>₹35,000 <small>/ month</small></h3>
+                    <a href="property-details.html">View ↗</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="colour-banner">
+    <div>
+        <span>💜 A LITTLE HELP GOES A LONG WAY</span>
+        <h2>Your dream home is waiting.<br>Let's find it together!</h2>
+        <p>Tell us what you're looking for and we'll help you get started.</p>
+        <a href="enquiry.php" class="banner-btn">Send an Enquiry →</a>
+    </div>
+    <div class="banner-emoji">🏡🌷</div>
+</section>
+
+<footer>
+    <h2>🏡 RentEase</h2>
+    <p>Making house hunting a happier experience.</p>
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    <p class="copyright">© 2026 RentEase. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
